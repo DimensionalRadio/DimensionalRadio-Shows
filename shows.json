@@ -10,7 +10,7 @@
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/covers/midnight-magazine.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/packages/midnight-magazine.drshow",
       "size": 16148,
-      "md5": "93c172e6c001ba3b424a3a633901a7e0",
+      "sha256": "e2799f9416e1c8cec357ce368b93329e0342178441c7f7cb30c3e53654660059",
       "tags": [
         "推荐",
         "简约",
@@ -20,7 +20,8 @@
       "requiresPlugins": [
         "歌词面板",
         "桌面频谱"
-      ]
+      ],
+      "md5": "93c172e6c001ba3b424a3a633901a7e0"
     },
     {
       "id": "vinyl-lounge",
@@ -32,7 +33,7 @@
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/covers/vinyl-lounge.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/packages/vinyl-lounge.drshow",
       "size": 14857,
-      "md5": "f453844b70bb1ed15e85c977b0d67b88",
+      "sha256": "954ea97394e424186be26b5a4040bb0289787355dc9b3d98a33e86f07dbd4998",
       "tags": [
         "推荐",
         "黑胶",
@@ -42,7 +43,8 @@
       "requiresPlugins": [
         "歌词面板",
         "桌面频谱"
-      ]
+      ],
+      "md5": "f453844b70bb1ed15e85c977b0d67b88"
     },
     {
       "id": "cyber-telemetry",
@@ -54,7 +56,7 @@
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/covers/cyber-telemetry.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/packages/cyber-telemetry.drshow",
       "size": 19991,
-      "md5": "9cab34100112c45c3280c99a01241338",
+      "sha256": "e9f0a5da5a92c0108d6644a65485e7c83a59bb64ab68823a062450ec9b79b4db",
       "tags": [
         "推荐",
         "赛博",
@@ -63,7 +65,8 @@
       ],
       "requiresPlugins": [
         "桌面频谱"
-      ]
+      ],
+      "md5": "9cab34100112c45c3280c99a01241338"
     },
     {
       "id": "sakura-wallpaper-minimal",
@@ -75,7 +78,7 @@
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/covers/sakura-wallpaper-minimal.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/packages/sakura-wallpaper-minimal.drshow",
       "size": 12287,
-      "md5": "09f8df5e4faf726f0cd54ce00cf501d6",
+      "sha256": "f3118d40586cceb8a56a40a29faef65757bd2847f50a3adba482407b4d7aad24",
       "tags": [
         "推荐",
         "透明",
@@ -84,7 +87,8 @@
       ],
       "requiresPlugins": [
         "桌面频谱"
-      ]
+      ],
+      "md5": "09f8df5e4faf726f0cd54ce00cf501d6"
     },
     {
       "id": "polar-cinema",
@@ -96,7 +100,7 @@
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/covers/polar-cinema.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/packages/polar-cinema.drshow",
       "size": 17394,
-      "md5": "e2c2d4b1ce05d7993d64c296cbc12093",
+      "sha256": "cfc98b0129c30ec2d63a8b3cb95508d469072ad32725e3d6ab7cf2ac154c3e99",
       "tags": [
         "推荐",
         "影院",
@@ -105,7 +109,8 @@
       ],
       "requiresPlugins": [
         "桌面频谱"
-      ]
+      ],
+      "md5": "e2c2d4b1ce05d7993d64c296cbc12093"
     },
     {
       "id": "zen-spotlight",
@@ -117,14 +122,15 @@
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/covers/zen-spotlight.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/packages/zen-spotlight.drshow",
       "size": 12275,
-      "md5": "3941f874e7bca3e20e437ecd1436f3ea",
+      "sha256": "fb5cffbf9063d6cdf62b2d37b7a682b5cec382119f71c9cf0944637e9eb5b63e",
       "tags": [
         "推荐",
         "极简",
         "居中",
         "免插件"
       ],
-      "requiresPlugins": []
+      "requiresPlugins": [],
+      "md5": "3941f874e7bca3e20e437ecd1436f3ea"
     },
     {
       "id": "mv-broadcast-light",
@@ -136,7 +142,7 @@
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/covers/mv-broadcast-light.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/packages/mv-broadcast-light.drshow",
       "size": 40584,
-      "md5": "a564cfb17ebc0e87fa0ec97217002e2f",
+      "sha256": "4eaf0bb4f008ca00177a106856f0e618c771c7af42f860b0291fb286fe63cc31",
       "tags": [
         "推荐",
         "MV",
@@ -145,7 +151,8 @@
       ],
       "requiresPlugins": [
         "桌面频谱"
-      ]
+      ],
+      "md5": "a564cfb17ebc0e87fa0ec97217002e2f"
     },
     {
       "id": "mv-broadcast-dark",
@@ -157,7 +164,7 @@
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/covers/mv-broadcast-dark.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/packages/mv-broadcast-dark.drshow",
       "size": 40623,
-      "md5": "bdbd905921efcf9c49d98284155a07b2",
+      "sha256": "b3c27d3edb139fd893c9500068f6b0273f6274bf93dad117e98b3f935d5d0615",
       "tags": [
         "推荐",
         "MV",
@@ -166,7 +173,8 @@
       ],
       "requiresPlugins": [
         "桌面频谱"
-      ]
+      ],
+      "md5": "bdbd905921efcf9c49d98284155a07b2"
     }
   ]
 }
