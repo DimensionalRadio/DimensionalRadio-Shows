@@ -1,3 +1,130 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "midnight-magazine",
+      "name": "午夜画报",
+      "description": "左倾拍立得封面配杂志眉线，右侧沉浸滚动歌词墙与细线频谱，适合夜间安静听歌。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/covers/midnight-magazine.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/packages/midnight-magazine.drshow",
+      "size": 16148,
+      "md5": "93c172e6c001ba3b424a3a633901a7e0",
+      "tags": [
+        "推荐",
+        "简约",
+        "杂志",
+        "歌词"
+      ],
+      "requiresPlugins": [
+        "歌词面板",
+        "桌面频谱"
+      ]
+    },
+    {
+      "id": "vinyl-lounge",
+      "name": "黑胶酒廊",
+      "description": "暖金光晕与半露旋转黑胶，右侧玻璃框承托清晰歌词墙与镜像柱频谱，氛围感拉满。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/covers/vinyl-lounge.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/packages/vinyl-lounge.drshow",
+      "size": 14857,
+      "md5": "f453844b70bb1ed15e85c977b0d67b88",
+      "tags": [
+        "推荐",
+        "黑胶",
+        "复古",
+        "歌词"
+      ],
+      "requiresPlugins": [
+        "歌词面板",
+        "桌面频谱"
+      ]
+    },
+    {
+      "id": "cyber-telemetry",
+      "name": "霓虹观测站",
+      "description": "深空玻璃底配青色全息光环、圆形封面与宽幅辉光柱频谱，充满科幻电台观测感。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/covers/cyber-telemetry.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/packages/cyber-telemetry.drshow",
+      "size": 19991,
+      "md5": "9cab34100112c45c3280c99a01241338",
+      "tags": [
+        "推荐",
+        "赛博",
+        "炫酷",
+        "全息"
+      ],
+      "requiresPlugins": [
+        "桌面频谱"
+      ]
+    },
+    {
+      "id": "sakura-wallpaper-minimal",
+      "name": "浮光壁纸伴侣",
+      "description": "完全透出你的动态壁纸，画面中央零遮挡，仅在边角悬浮时钟、毛玻璃曲目卡与轻盈歌词。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/covers/sakura-wallpaper-minimal.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/packages/sakura-wallpaper-minimal.drshow",
+      "size": 12287,
+      "md5": "09f8df5e4faf726f0cd54ce00cf501d6",
+      "tags": [
+        "推荐",
+        "透明",
+        "壁纸伴侣",
+        "极简"
+      ],
+      "requiresPlugins": [
+        "桌面频谱"
+      ]
+    },
+    {
+      "id": "polar-cinema",
+      "name": "极光影院",
+      "description": "宽银幕上下遮幅配电影字幕歌词、左下紧凑封面与轻盈叠浪频谱，画面开阔沉浸。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/covers/polar-cinema.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/packages/polar-cinema.drshow",
+      "size": 17394,
+      "md5": "e2c2d4b1ce05d7993d64c296cbc12093",
+      "tags": [
+        "推荐",
+        "影院",
+        "宽银幕",
+        "氛围"
+      ],
+      "requiresPlugins": [
+        "桌面频谱"
+      ]
+    },
+    {
+      "id": "zen-spotlight",
+      "name": "静谧焦点",
+      "description": "零插件依赖的纯粹居中构图，柔光衬托专辑封面与多行歌词，开箱即用安静耐看。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/covers/zen-spotlight.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/packages/zen-spotlight.drshow",
+      "size": 12275,
+      "md5": "3941f874e7bca3e20e437ecd1436f3ea",
+      "tags": [
+        "推荐",
+        "极简",
+        "居中",
+        "免插件"
+      ],
+      "requiresPlugins": []
+    }
+  ]
 }
