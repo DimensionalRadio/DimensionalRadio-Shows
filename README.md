@@ -8,9 +8,10 @@
 
 ```text
 DimensionalRadio-Shows/
-├── shows.json    # 演出广场清单
-├── covers/       # 演出预览封面（推荐 16:9）
-└── packages/     # .drshow 演出套装文件
+├── shows.json      # 演出广场清单
+├── shows.json.sig  # 清单签名文件
+├── covers/         # 演出预览封面（推荐 16:9）
+└── packages/       # .drshow 演出套装文件
 ```
 
 ## `shows.json` 格式
@@ -28,7 +29,8 @@ DimensionalRadio-Shows/
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/covers/demo-show.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-Shows/main/packages/demo-show.drshow",
       "size": 123456,
-      "md5": "小写 32 位 MD5",
+      "sha256": "小写 64 位 SHA-256（主校验字段）",
+      "md5": "小写 32 位 MD5（兼容保留）",
       "tags": ["推荐"],
       "requiresPlugins": ["歌词面板", "桌面频谱"]
     }
